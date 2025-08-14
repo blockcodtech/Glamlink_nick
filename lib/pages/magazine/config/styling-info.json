@@ -1,0 +1,84 @@
+[
+  {
+    "text": "The",
+    "style": {
+      "font_family": "Georgia, serif",
+      "font_weight": "normal",
+      "font_size": "24px",
+      "font_style": "italic",
+      "letter_spacing": "0px",
+      "text_transform": "none"
+    }
+  },
+  {
+    "text": "GLAMLINK",
+    "style": {
+      "font_family": "'Playfair Display', serif",
+      "font_weight": "700",
+      "font_size": "48px",
+      "letter_spacing": "-1px",
+      "text_transform": "uppercase"
+    }
+  },
+  {
+    "text": "edit",
+    "style": {
+      "font_family": "Georgia, serif",
+      "font_weight": "normal",
+      "font_size": "20px",
+      "font_style": "italic",
+      "letter_spacing": "0px",
+      "text_transform": "none"
+    }
+  },
+  {
+    "text": "MELANIE MARKS",
+    "style": {
+      "font_family": "'Arial Black', sans-serif",
+      "font_weight": "900",
+      "font_size": "32px",
+      "letter_spacing": "0.5px",
+      "text_transform": "uppercase"
+    }
+  },
+  {
+    "text": "Founder of Glaml​ink",
+    "style": {
+      "font_family": "Helvetica, sans-serif",
+      "font_weight": "normal",
+      "font_size": "18px",
+      "letter_spacing": "0px",
+      "text_transform": "none"
+    }
+  },
+  {
+    "text": "DISRUPTING THE BEAUTY INDUSTRY",
+    "style": {
+      "font_family": "'Arial Black', sans-serif",
+      "font_weight": "900",
+      "font_size": "24px",
+      "letter_spacing": "0.5px",
+      "text_transform": "uppercase"
+    }
+  },
+  {
+    "text": "Meet The Founding Pros",
+    "style": {
+      "font_family": "Helvetica, sans-serif",
+      "font_weight": "normal",
+      "font_size": "16px",
+      "letter_spacing": "0px",
+      "text_transform": "none"
+    }
+  },
+  {
+    "text": "The AI Tease",
+    "style": {
+      "font_family": "Helvetica, sans-serif",
+      "font_weight": "normal",
+      "font_size": "16px",
+      "letter_spacing": "0px",
+      "text_transform": "none"
+    }
+  }
+]

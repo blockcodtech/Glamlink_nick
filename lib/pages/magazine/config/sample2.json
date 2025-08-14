@@ -1,0 +1,544 @@
+{
+  "featured": false,
+  "issueNumber": 1,
+  "subtitle": "Volume #1, Issue #100: The Launch Edition",
+  "issueDate": "2025-08-04",
+  "featuredPerson": "MELANIE MARKS",
+  "useCoverBackground": true,
+  "id": "2025-08-04",
+  "urlId": "issue-1",
+  "coverImageAlt": "Glamlink Magazine Issue 1 - Summer Glow Edition",
+  "featuredTitle": "Founder & CEO",
+  "description": "<div>Welcome to the premiere issue of The Glamlink Edit, your front-row seat to the most coveted treatments, trendsetters, and innovations in beauty and wellness. In these pages, we unveil artistry at its finest, results worth talking about, and the names everyone will soon know.</div><div><br></div><div>Our cover star, Melanie Marks-Founder of Glamlink, defines what it means to lead and inspire. Inside, discover why Jet Plasma is captivating the industry, explore curated product picks from top professionals, and catch a glimpse of exciting new Glamlink features rolling out.</div><div><br></div><div>Every feature, every image, every word has been chosen with intention, to inspire, connect, and celebrate the best our industry has to offer.</div><div><br></div><div>Featured Inside:</div><div><br></div><div>&nbsp;Melanie Marks-Exclusive interview + cover spread</div><div>Jet Plasma:Tthe treatment thats changed the skin game</div><div>Pro product picks you can shop in Glamlink</div><div>Exciting new Features in Glamlink&nbsp;</div><div><br></div>",
+  "visible": true,
+  "coverQuote": "<i>Just Do It - Nike</i>",
+  "coverBackgroundImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2F2025-08-04%2Fbackground%2Fbackground_1754885568813_cover_2.png?alt=media&token=0826e36d-5e21-4bbf-8723-d05c4b9556cd",
+  "isEmpty": false,
+  "sections": [
+    {
+      "subtitle": "Platform Updates & Features",
+      "title": "What's New in Glamlink",
+      "content": {
+        "type": "whats-new-glamlink",
+        "features": [
+          {
+            "icon": "🤖",
+            "availability": "Now Live",
+            "description": "Generate professional product descriptions, provider bios, and marketing content with one click",
+            "title": "AI Content Generator"
+          },
+          {
+            "availability": "Now Live",
+            "title": "Brand Setup Wizard",
+            "icon": "🚀",
+            "description": "Complete brand profile setup in under 10 minutes with our guided questionnaire"
+          },
+          {
+            "description": "Showcase products and transformations with beautiful image galleries",
+            "title": "Multi-Image Galleries",
+            "icon": "📸",
+            "availability": "Now Live"
+          }
+        ],
+        "sneakPeeks": [
+          {
+            "title": "Live Commerce Integration",
+            "teaser": "Host live shopping events directly from your Glamlink storefront",
+            "releaseDate": "September 2025"
+          },
+          {
+            "releaseDate": "Q4 2025",
+            "teaser": "Manage your brand on the go with our upcoming iOS and Android apps",
+            "title": "Mobile App"
+          }
+        ],
+        "usageBoosts": [
+          {
+            "impact": "Increases visibility in search results",
+            "metric": "+65%",
+            "title": "Add 5+ Products"
+          },
+          {
+            "impact": "Builds trust with potential clients",
+            "title": "Upload Before/After Photos",
+            "metric": "+120%"
+          },
+          {
+            "title": "Enable Online Booking",
+            "impact": "Converts browsers into buyers",
+            "metric": "+85%"
+          }
+        ],
+        "tips": [
+          {
+            "link": "/help/image-optimization",
+            "description": "Use high-quality, well-lit photos to increase engagement by up to 40%",
+            "title": "Optimize Your Images"
+          },
+          {
+            "link": "/profile/brand",
+            "title": "Complete Your Profile",
+            "description": "Brands with complete profiles see 3x more client inquiries"
+          },
+          {
+            "title": "Use AI Wisely",
+            "description": "Customize AI-generated content to maintain your unique brand voice",
+            "link": "/help/ai-tools"
+          }
+        ]
+      },
+      "id": "whats-new-1",
+      "type": "whats-new-glamlink"
+    },
+    {
+      "title": "Cover Pro Feature",
+      "id": "cover-pro-feature-1",
+      "content": {
+        "professionalImage": "/images/cover_1_edited.png",
+        "professionalTitle": "Founder & CEO of Glamlink",
+        "niche": "Creating technology solutions for beauty entrepreneurs, focusing on AI-powered tools and multi-tenant marketplace architecture that allows professionals to build their own branded storefronts.",
+        "coverImageAlt": "Melanie Marks - Glamlink Founder",
+        "type": "cover-pro-feature",
+        "glamlinkUsage": "As the founder, Melanie uses Glamlink to showcase how the platform works, demonstrating features like AI content generation, brand management tools, and the comprehensive admin panel. She regularly tests new features with her own demo brand to ensure they meet the needs of beauty professionals.",
+        "pullQuote": "Beauty has the power to transform lives. Glamlink empowers the transformers.",
+        "socialLinks": {
+          "website": "https://glamlink.com",
+          "instagram": "https://instagram.com/glamlink",
+          "glamlinkProfile": "/brand/glamlink"
+        },
+        "achievements": [
+          "Built Glamlink from concept to launch as a solo founder",
+          "Created the first AI-powered beauty marketplace platform",
+          "Developed proprietary technology for multi-tenant brand management",
+          "Pioneered the integration of AI content generation for beauty businesses",
+          "Established partnerships with leading beauty professionals nationwide"
+        ],
+        "professionalName": "Melanie Marks",
+        "coverImage": "/images/cover_1_edited.png",
+        "journey": "Melanie Marks didn't set out to revolutionize the beauty industry. As a licensed aesthetician with over 15 years of experience, she witnessed firsthand the struggles beauty professionals faced in building their brands and connecting with clients in the digital age.\n\n\"I saw incredibly talented professionals who were masters at their craft but struggled with the business side,\" Melanie recalls. \"They were spending more time on marketing and administrative tasks than doing what they loved – making people feel beautiful.\"\n\nThis observation sparked the idea for Glamlink in 2023. Melanie envisioned a platform that would empower beauty entrepreneurs by providing them with the tools they needed to succeed in the digital marketplace."
+      },
+      "type": "cover-pro-feature",
+      "subtitle": "Melanie Marks: Building the Future of Beauty"
+    },
+    {
+      "type": "maries-corner",
+      "title": "From The Treatment Room",
+      "id": "featured-story-3",
+      "content": {
+        "showAuthorInHeader": true,
+        "subtitleColor": "text-yellow-600",
+        "dropCapColor": "",
+        "enableSingleColumn": false,
+        "quoteStyle": "inline",
+        "enableDropCap": true,
+        "authorImageHeight": 200,
+        "subtitle2Color": "text-gray-900",
+        "subtitle2": "Why one skincare expert says its time to rethink the industry's \"gold standard\" ingredient and what to do instead ",
+        "subtitle2FontFamily": "font-[Lato,sans-serif]",
+        "badgeFontSize": "text-xs",
+        "badgePadding": "px-3 py-1",
+        "type": "maries-corner",
+        "tagline": "Retinol:  The Beauty Myth That's Aging Your Skin",
+        "socialLink": {
+          "qrCode": "https://apps.apple.com/us/app/glamlink/id6502334118",
+          "handle": "mmmbeautysecrets",
+          "followText": "Follow Marie",
+          "platform": "GlamLink"
+        },
+        "showSocialLink": true,
+        "authorImageBackground": "bg-[#f5e6d3]",
+        "showMariesPicks": false,
+        "authorImageWidth": 200,
+        "headerLayout": "layout2",
+        "sideStories": [
+          {
+            "number": "1",
+            "title": "Hydrate & Moisturize",
+            "content": "Keep skin supple with products that lock in moisture. Dry skin will age you fast!"
+          },
+          {
+            "title": "Professional Care Counts",
+            "content": "Schedule monthly treatments with a licensed aesthetician for advanced exfoliation and deep nourishment,",
+            "number": "2"
+          },
+          {
+            "title": "Routine Is Everything",
+            "content": "Commit to a morning and evening regimen with a cleanser, targeted serum, moisturizer and SPF.",
+            "number": "3"
+          }
+        ],
+        "dropCapStyle": "classic",
+        "mainStory": {
+          "authorTitle": "Clinical Aesthetician and Founder of MAYARI Skincare",
+          "authorImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754938124116_IMG_8053.JPEG?alt=media&token=b362215d-9a17-42dc-9a79-10f3144f799f",
+          "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754946848110_Your%20paragraph%20text-20.png?alt=media&token=4491b8d3-331f-4306-a8e9-1303fe27e9d4",
+          "articleTitle": "Why I Advise Against Retinol Use",
+          "title": "There is no quicker way to look older than your age, than to have dry skin",
+          "content": "<span style=\"font-family: var(--font-roboto),Roboto,sans-serif;\">When I first became a licensed aesthetician, I went straight to work at a medical spa. &nbsp;Retinol was everywhere, prescribed to anyone who asked for it. &nbsp;Many of those patients would end up in my treatment room.</span><br><div><br></div><div>Fresh out of aesthetics school, I still carried the weight of textbook teachings. &nbsp;I'd been a skincare devotee my entire life, devouring ingredient research and product studies, &nbsp;I thought I knew exactly how skin should be treated. &nbsp;But it didn't take long to realize that much of what I'd been taught conflicted with what I was seeing in real life. &nbsp;</div><div><br></div><div>Client after client arrived with the same issues after weeks of retinol use: &nbsp;dryness, dehydration, redness, irritation, heightened sensitivity and in some cases, an increase in hyperpigmentation (brown spots). &nbsp;My initial advice was to reduce usage to one or two nights a week, allowing skin time to adjust. &nbsp;But even then, the problems persisted. &nbsp;It wasn't until I had clients stop retinol completely that their skin truly improved. &nbsp;</div><div><br></div><div>The mainstream belief is that retinol is the gold standard in anti-aging because it speeds up cellular turnover. In my experience, it often does the opposite, accelerating visible aging by stripping the skin of its moisture. I always tell people, \"There's no quicker way to look older than your age than to have dry skin\".</div><div><br></div><div>Many people are disappointed too hear this, given retinol's growing reputation. &nbsp;But skincare is not a \"one size fits all\" science, and popularity doesn't guarantee truth, &nbsp;My advice for a youthful complexion? &nbsp;Keep skin consistently hydrated and moisturized, ideally with monthly professional treatments that include advance exfoliation, such as dermaplaning, to restore that luminous, healthy glow.</div><div><br></div><div>I'll never forget one man who swore retinol had transformed his skin. &nbsp;He'd been using it for three years, until I looked up his product and discovered it didn't contain a drop of retinol. &nbsp;He'd achieved great skin without it, proving my point entirely.</div><div><br></div><div>If you want to age beautifully, focus on a non-comedogenic skincare routine, morning and night, that includes cleansing, a targeted serum, moisturizer, and eye cream if needed. &nbsp;The true secret to timeless skin isn't in a bottle of retinol, it's in keeping the skin healthy. &nbsp;</div>",
+          "authorName": "Marie Matteucci"
+        },
+        "subtitle2FontSize": "text-base",
+        "title": "From The Treatment Room",
+        "authorImageSize": "custom",
+        "showSideStories": true,
+        "quoteAlignment": "bottom-center",
+        "badgeWidth": "fixed",
+        "quoteTextColor": "text-white",
+        "badgeText": "FOUNDING PRO",
+        "mariesPicks": {
+          "title": "MARIE'S PICKS"
+        },
+        "authorBadgePosition": "bottom-center"
+      },
+      "subtitle": "Retinol:  The Beauty Myth That's Aging Your Skin"
+    },
+    {
+      "type": "top-treatment",
+      "content": {
+        "bookingLink": "/search/treatments/hydrafacial",
+        "heroImage": "/images/placeholder.png",
+        "benefits": [
+          "Deep cleansing and exfoliation",
+          "Intense hydration boost",
+          "Reduced appearance of fine lines",
+          "Even skin tone and texture",
+          "No downtime required"
+        ],
+        "type": "top-treatment",
+        "beforeAfter": {
+          "before": "/images/placeholder.png",
+          "after": "/images/placeholder.png"
+        },
+        "frequency": "Monthly",
+        "priceRange": "$150-$300",
+        "additionalInfo": "Pro tip: Combine with LED therapy for enhanced results and offer as a premium package.",
+        "whyTrending": "Hydrafacial has become the go-to treatment for instant glow and deep hydration. With its gentle yet effective approach, it's perfect for all skin types and delivers immediate results that clients love to share on social media.",
+        "proInsights": [
+          {
+            "proName": "Sarah Chen, MD",
+            "quote": "Hydrafacial is my most requested treatment. Clients love that they can see results immediately and there's no recovery time.",
+            "proImage": "/images/placeholder.png"
+          }
+        ],
+        "results": "Immediate glow with continued improvement over 7 days. Best results with monthly treatments.",
+        "treatmentName": "Hydrafacial",
+        "whyItMatters": "In today's instant-gratification world, clients want treatments that deliver visible results immediately. Hydrafacial not only meets this demand but also provides long-term skin health benefits.",
+        "duration": "30-45 min"
+      },
+      "subtitle": "Hydrafacial",
+      "title": "Top Treatment of the Month",
+      "id": "top-treatment-1"
+    },
+    {
+      "title": "Top Product Spotlight",
+      "content": {
+        "price": 68,
+        "proRecommendation": {
+          "quote": "I recommend this to all my clients looking to brighten their complexion. The results speak for themselves!",
+          "proName": "Lisa Wang",
+          "proImage": "/images/placeholder.png"
+        },
+        "description": "A powerhouse serum combining stable Vitamin C with Vitamin E and Ferulic Acid for maximum brightening and antioxidant protection. This lightweight formula absorbs quickly and works under any moisturizer or SPF.",
+        "keyFeatures": [
+          "20% stable Vitamin C complex",
+          "Brightens dark spots in 4 weeks",
+          "Protects against environmental damage",
+          "Suitable for all skin types",
+          "Fragrance-free formula"
+        ],
+        "discount": 20,
+        "ingredients": [
+          "Vitamin C (20%)",
+          "Vitamin E",
+          "Ferulic Acid",
+          "Hyaluronic Acid",
+          "Niacinamide"
+        ],
+        "unitsSold": 2500,
+        "reviewHighlights": [
+          "My dark spots have faded significantly after just 3 weeks!",
+          "Love how this makes my skin glow without being greasy",
+          "Finally a Vitamin C serum that doesn't irritate my sensitive skin"
+        ],
+        "type": "top-product-spotlight",
+        "similarProducts": [
+          {
+            "image": "/images/placeholder.png",
+            "price": 72,
+            "id": "prod-2",
+            "link": "/brand/glowlab/products/retinol-cream",
+            "name": "Retinol Renewal Cream"
+          },
+          {
+            "name": "Hydrating Face Oil",
+            "id": "prod-3",
+            "price": 58,
+            "link": "/brand/glowlab/products/face-oil",
+            "image": "/images/placeholder.png"
+          }
+        ],
+        "isBestseller": true,
+        "reviewCount": 342,
+        "rating": 4.8,
+        "productImage": "/images/placeholder.png",
+        "productName": "Vitamin C + E Brightening Serum",
+        "shopLink": "/brand/glowlab/products/vitamin-c-serum",
+        "originalPrice": 85,
+        "brandName": "GlowLab Pro"
+      },
+      "type": "top-product-spotlight",
+      "subtitle": "Best-Selling Beauty Essential",
+      "id": "product-spotlight-1"
+    },
+    {
+      "content": {
+        "stories": [
+          {
+            "caption": "Amazing transformation using the new Hydrafacial technique! Swipe to see the before 👉",
+            "comments": 28,
+            "image": "/images/placeholder.png",
+            "timestamp": "2 hours ago",
+            "storyType": "before-after",
+            "profileName": "Sarah Beauty Studio",
+            "likes": 342,
+            "profileImage": "/images/placeholder.png",
+            "link": "/brand/sarah-beauty/posts/1",
+            "tags": [
+              "hydrafacial",
+              "glowingskin",
+              "transformation"
+            ]
+          },
+          {
+            "link": "/brand/glow-aesthetics/videos/1",
+            "comments": 15,
+            "tags": [
+              "tutorial",
+              "vitaminc",
+              "skincare"
+            ],
+            "storyType": "tutorial",
+            "profileName": "Glow Aesthetics",
+            "views": 1200,
+            "timestamp": "5 hours ago",
+            "caption": "Quick tutorial: How to apply Vitamin C serum for maximum effectiveness 🍊",
+            "isVideo": true,
+            "image": "/images/placeholder.png",
+            "likes": 256,
+            "profileImage": "/images/placeholder.png"
+          },
+          {
+            "comments": 12,
+            "likes": 189,
+            "link": "/brand/luxe-lashes/services/hybrid",
+            "caption": "New hybrid lash extensions just dropped! Book now for 20% off first appointment",
+            "profileImage": "/images/placeholder.png",
+            "image": "/images/placeholder.png",
+            "storyType": "product",
+            "tags": [
+              "lashes",
+              "newservice",
+              "promotion"
+            ],
+            "timestamp": "1 day ago",
+            "profileName": "Luxe Lashes"
+          },
+          {
+            "likes": 127,
+            "image": "/images/placeholder.png",
+            "link": "/brand/beauty-lab-pro/reviews",
+            "profileName": "Beauty Lab Pro",
+            "tags": [
+              "review",
+              "testimonial",
+              "happyclient"
+            ],
+            "timestamp": "3 days ago",
+            "profileImage": "/images/placeholder.png",
+            "comments": 8,
+            "storyType": "review",
+            "caption": "5 stars from Jennifer! 'Best facial I've ever had!' Read more reviews on our profile"
+          }
+        ],
+        "featuredStories": [
+          {
+            "title": "Microblading Mastery",
+            "profileName": "Brow Bar Studio",
+            "badge": "Most Viewed",
+            "image": "/images/placeholder.png",
+            "link": "/brand/brow-bar/featured/microblading",
+            "description": "Watch how this pro creates perfect natural-looking brows",
+            "profileImage": "/images/placeholder.png"
+          },
+          {
+            "image": "/images/placeholder.png",
+            "title": "Summer Skin Prep",
+            "profileName": "Radiance Med Spa",
+            "badge": "Editor's Pick",
+            "profileImage": "/images/placeholder.png",
+            "description": "Essential treatments before your vacation",
+            "link": "/brand/radiance/featured/summer"
+          }
+        ],
+        "type": "glamlink-stories"
+      },
+      "id": "glamlink-stories-1",
+      "type": "glamlink-stories",
+      "subtitle": "This Week's Top Posts",
+      "title": "Glamlink Stories"
+    },
+    {
+      "content": {
+        "type": "spotlight-city",
+        "topPros": [
+          {
+            "specialty": "Bridal & Special Events",
+            "link": "/brand/diamond-rose",
+            "image": "/images/placeholder.png",
+            "name": "Diamond Rose Beauty",
+            "achievement": "Official makeup artist for 500+ Vegas weddings"
+          },
+          {
+            "image": "/images/placeholder.png",
+            "name": "Neon Glow Aesthetics",
+            "link": "/brand/neon-glow",
+            "specialty": "24-Hour Beauty Services",
+            "achievement": "Only round-the-clock beauty service on the Strip"
+          },
+          {
+            "name": "ShowTime Glam",
+            "link": "/brand/showtime",
+            "image": "/images/placeholder.png",
+            "specialty": "Performance Makeup",
+            "achievement": "Trusted by Cirque du Soleil performers"
+          }
+        ],
+        "localEvents": [
+          {
+            "date": "September 15-22, 2025",
+            "location": "Las Vegas Convention Center",
+            "title": "Vegas Beauty Week",
+            "description": "The largest beauty trade show in the Southwest"
+          },
+          {
+            "date": "Every Saturday in August",
+            "location": "Various Vegas Pools",
+            "title": "Poolside Beauty Popup",
+            "description": "Mobile beauty services at major pool parties"
+          }
+        ],
+        "trends": [
+          {
+            "name": "24-Hour Glow",
+            "popularity": "hot",
+            "description": "Long-lasting makeup that survives Vegas nights"
+          },
+          {
+            "description": "Waterproof everything for dayclub season",
+            "name": "Pool Party Proof",
+            "popularity": "trending"
+          },
+          {
+            "description": "Dramatic lash extensions inspired by Vegas performers",
+            "name": "Showgirl Lashes",
+            "popularity": "emerging"
+          }
+        ],
+        "description": "Where beauty meets entertainment - discover the pros making Vegas glamorous 24/7",
+        "cityName": "Las Vegas",
+        "cityImage": "/images/placeholder.png"
+      },
+      "title": "Spotlight City",
+      "type": "spotlight-city",
+      "subtitle": "Las Vegas: The Beauty Capital of Entertainment",
+      "id": "spotlight-city-vegas"
+    }
+  ],
+  "editorNote": "<div>When I first stepped into the beauty industry over a decade ago, I fell in love with the artistry, the transformations, and the confidence we bring to people every day. But I also saw something missing — talented professionals working harder than ever, yet still struggling to be discovered, to connect with clients, and to earn what they truly deserve.</div><div>That’s why I created Glamlink, a platform built for beauty and wellness professionals, by one of our own. A place where your work is showcased, your expertise is valued, and every post, video, or product is one step closer to a booking or a sale.</div><div>The Glamlink Edit is the heartbeat of that mission.</div><div>Every week, we’ll spotlight the pros who inspire us, the treatments changing the game, the products delivering real results, and the trends shaping what’s next. Our mission is to give visibility and opportunity to the people and brands driving the beauty and wellness industry forward.</div><div>Whether you’re here to be featured, to discover your next favorite treatment, or to shop directly from trusted professionals, you’re in the right place.</div><div>This is where beauty and wellness come alive and where your story belongs.</div><div>See you inside,</div><div><br></div><div><br></div><div><br></div><div>Melanie Marks</div><div>Founder of Glamlink&nbsp;</div><div>The Glamlink Edit</div>",
+  "textPlacement": {
+    "featuredTitlePosition": {
+      "sm": {
+        "left": "55%",
+        "top": "86%"
+      },
+      "md": {
+        "left": "54%",
+        "top": "85%"
+      },
+      "2xl": {
+        "top": "80%",
+        "left": "48%"
+      },
+      "default": {
+        "left": "52%",
+        "top": "80%"
+      },
+      "lg": {
+        "top": "82%",
+        "left": "53%"
+      }
+    },
+    "titlePosition": {
+      "2xl": {
+        "textAlign": "center",
+        "top": "88%",
+        "left": "10%"
+      },
+      "default": {
+        "textAlign": "left",
+        "top": "88%",
+        "left": "23%"
+      },
+      "sm": {
+        "top": "91%",
+        "left": "33%"
+      },
+      "md": {
+        "top": "91%",
+        "left": "32%"
+      },
+      "lg": {
+        "top": "88%",
+        "left": "17%"
+      }
+    },
+    "horizontalAlign": "center",
+    "featuredPersonPosition": {
+      "2xl": {
+        "top": "57%",
+        "width": "200px",
+        "left": "1%"
+      },
+      "md": {
+        "top": "52%",
+        "width": "",
+        "left": "2%"
+      },
+      "default": {
+        "top": "55%",
+        "left": "2%",
+        "width": "150px"
+      },
+      "lg": {
+        "width": "200px",
+        "left": "0%",
+        "top": "50%"
+      },
+      "sm": {
+        "width": "170px",
+        "top": "55%",
+        "left": "3%"
+      }
+    },
+    "verticalAlign": "bottom"
+  },
+  "title": "The Glamlink Edit",
+  "coverImage": "/images/cover_1_edited_transparent.png",
+  "featuredPersonIssueHeight": {
+    "md": "520px",
+    "2xl": "300px",
+    "default": "300px",
+    "lg": "340px",
+    "sm": "430px"
+  }
+}
