@@ -1,0 +1,691 @@
+{
+  "coverQuotePosition": "in-image",
+  "urlId": "issue-1",
+  "id": "2025-08-04",
+  "coverBackgroundImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2F2025-08-04%2Fbackground%2Fbackground_1754885568813_cover_2.png?alt=media&token=0826e36d-5e21-4bbf-8723-d05c4b9556cd",
+  "subtitle": "Volume #1, Issue #100: The Launch Edition",
+  "featuredTitle": "Founder & CEO",
+  "featured": true,
+  "featuredPersonIssueHeight": {
+    "default": "300px",
+    "lg": "340px",
+    "md": "520px",
+    "2xl": "300px",
+    "sm": "430px"
+  },
+  "visible": true,
+  "editorNote": "<div>When I first stepped into the beauty industry over a decade ago, I fell in love with the artistry, the transformations, and the confidence we bring to people every day. But I also saw something missing — talented professionals working harder than ever, yet still struggling to be discovered, to connect with clients, and to earn what they truly deserve.</div><div><br></div><div>That’s why I created Glamlink, a platform built for beauty and wellness professionals, by one of our own. A place where your work is showcased, your expertise is valued, and every post, video, or product is one step closer to a booking or a sale.</div><div><br></div><div>The Glamlink Edit is the heartbeat of that mission.</div><div><br></div><div>Every week, we’ll spotlight the pros who inspire us, the treatments changing the game, the products delivering real results, and the trends shaping what’s next. Our mission is to give visibility and opportunity to the people and brands driving the beauty and wellness industry forward.</div><div><br></div><div>Whether you’re here to be featured, to discover your next favorite treatment, or to shop directly from trusted professionals, you’re in the right place.</div><div><br></div><div>This is where beauty and wellness come alive and where your story belongs. See you inside,</div><div><br></div><div><br></div><div>Melanie Marks</div><div>Founder of Glamlink&nbsp;</div><div>The Glamlink Edit</div><div><br></div>",
+  "useCoverBackground": true,
+  "coverImage": "/images/cover_1_edited_transparent.png",
+  "description": "<p>Welcome to the premiere issue of The Glamlink Edit, your front-row seat to the most coveted treatments, trendsetters, and innovations in beauty and wellness. In these pages, we unveil artistry at its finest, results worth talking about, and the names everyone will soon know.</p><p><br>Featured Inside:</p><p><br></p><p>Melanie Marks-Exclusive interview + cover spread</p><p>From The Treatment Room with Marie Matteucci</p><p>Jet Plasma: The treatment thats changed the skin game</p><p>Founder's product picks you can shop in Glamlink</p><p>Exciting new Features in Glamlink&nbsp;</p>",
+  "title": "The Glamlink Edit",
+  "coverQuote": "<p><em>\"If something is broken, you can either complain or build something better.\"</em></p>",
+  "issueNumber": 1,
+  "featuredPerson": "MELANIE MARKS",
+  "sections": [
+    {
+      "content": {
+        "subtitleAlignment": "center",
+        "subtitleColor": "text-glamlink-teal",
+        "sneakPeeks": [
+          {
+            "releaseDate": "2025-08-24",
+            "teaser": "Come support women in business and experience the future of beauty and wellness. Get a hands-on demo of the Glamlink app, sign up on the spot, and unlock exclusive perks-including opportunities to be spotlighted in The Glamlink Edit.",
+            "title": "Join Us At Women's Expo 8/23 At Orleans Arena "
+          },
+          {
+            "title": "Sell Your Favorite Professional Products",
+            "teaser": "Launch your own shop inside Glamlink and turn every recommendation into revenue. From pro-grade products to must-have tools, you’ll sell directly to beauty lovers who are ready to buy from you.\n",
+            "releaseDate": "2025"
+          },
+          {
+            "releaseDate": "2025-08-31",
+            "teaser": "Earn Glam Coins every time you post, sell, or engage on Glamlink. Redeem them for boosts, spotlight features, ads, and more. Every coin you earn fuels your visibility, your reach, and your revenue.",
+            "title": "Glam Coins-Earn While Building "
+          },
+          {
+            "releaseDate": "2025-09-30",
+            "title": "AI Discovery That Woks For You",
+            "teaser": "Beauty’s smartest matchmaker working behind the scenes to connect the right clients to the right pros, treatments, and products"
+          }
+        ],
+        "titleFontFamily": "font-[Montserrat,sans-serif]",
+        "features": [
+          {
+            "icon": "🎯",
+            "availability": "Now Live",
+            "title": "Geolocation Discovery",
+            "description": "Clients can search for any service or specialty, frrom facial to lymphatic and instantly see a curated list of professionals. "
+          },
+          {
+            "description": "Every post and clip builds your footprint in the beauty and wellness space. Show your work, share your expertise, and let your personality shine.  Whether it’s a transformation video, a behind-the-scenes moment, or your professional tips.",
+            "title": "Posts & Clips",
+            "icon": "❤️",
+            "availability": "Now Live"
+          },
+          {
+            "availability": "Now Live",
+            "title": "Photo Album ",
+            "icon": "📸",
+            "description": "Highlight your story, share your accomplishments, and give potential clients a clear picture of why you’re the best at what you do.  Create multiple galleries dedicated to your treatments, each with before-and-after results, process videos, testimonials, and real client transformations.  It’s your work-organized, professional, and ready to turn curiosity into bookings."
+          },
+          {
+            "description": "Ask your favorite clients to share their experience, every review builds your credibility and helps new clients feel confident booking with you. Soon, our curated post-booking review feature will make it effortless for clients to leave feedback right after their appointment, so your best work is always fresh in the spotlight.",
+            "title": "Trusted Reviews",
+            "availability": "Now Live",
+            "icon": "✅"
+          },
+          {
+            "title": "Bookings",
+            "icon": "💎",
+            "availability": "Now Live ",
+            "description": "Add your treatments and set your hours of availability so clients can easily request appointments. Stay in control of your calendar, confirm bookings with a tap, and never miss an opportunity to turn interest into a confirmed client."
+          },
+          {
+            "icon": "✨",
+            "title": "The GLAMLINK edit ",
+            "availability": "Now Live",
+            "description": "Our weekly digital magazine celebrates the best in beauty and wellness, highlighting top professionals from across the U.S. Each issue features a trending treatment, showcased by a pro offering it inside the app and our pick for the top product of the week. Want to be featured? Share your story, treatment or product with us at theglamlinkedit@glamlink.net and you could be our next spotlight."
+          }
+        ],
+        "tips": [
+          {
+            "description": "Showcase your artistry, passion and results behind your work.. Every photo, post and clip builds trust, inspires clients, and grows your business.",
+            "link": "",
+            "title": "Share Your Beauty Journey"
+          },
+          {
+            "title": "Build a Scroll Stopping Profile",
+            "link": "",
+            "description": "Fill out your photo albums, treatments, shop, reviews. A complete profile gets more clicks, more trust, and more bookings"
+          },
+          {
+            "description": "Invite other professionals to join Glamlink. The bigger our community, the more clients we all reach and the more your own profile gets discovered.",
+            "link": "",
+            "title": "Grow Together, Win Together"
+          }
+        ],
+        "type": "whats-new-glamlink",
+        "usageBoosts": [],
+        "subtitleFontFamily": "font-[Roboto,sans-serif]",
+        "titleAlignment": "center"
+      },
+      "subtitle": "Features, Launches & Events",
+      "type": "whats-new-glamlink",
+      "backgroundColor": {
+        "tips": "bg-white/80",
+        "main": "bg-gradient-to-br from-glamlink-teal/5 to-glamlink-purple/5 py-12 px-8"
+      },
+      "id": "whats-new-1",
+      "title": "The Glam Drop "
+    },
+    {
+      "subtitle": "Melanie Marks: Building the Future of Beauty",
+      "type": "cover-pro-feature",
+      "id": "cover-pro-feature-1",
+      "title": "Cover Pro Feature",
+      "content": {
+        "nicheHeaderFontFamily": "font-sans",
+        "professionalTitle": "Founder & CEO of Glamlink",
+        "photoGallery": {
+          "title": "The Glamlink Inner Circle",
+          "images": [
+            {
+              "alt": "",
+              "caption": "Editor In Chief & CEO",
+              "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755056724535_Marie-15641.jpg?alt=media&token=69cf484e-82a0-40e6-b28c-830855725762"
+            },
+            {
+              "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755056415321_IMG_5034.jpg?alt=media&token=5f0b1a2e-af88-4a73-ae47-eb53ef66ec4c",
+              "caption": "My Why That Fuels The Journey",
+              "alt": ""
+            }
+          ]
+        },
+        "titleAlignment": "left",
+        "nicheTextFontFamily": "font-sans",
+        "nicheTextAlignment": "left",
+        "subtitleAlignment": "left",
+        "professionalName": "Melanie Marks",
+        "titleFontFamily": "font-[Montserrat,sans-serif]",
+        "nicheTextFontWeight": "font-normal",
+        "achievements": [
+          "Built Glamlink from concept to launch as a solo founder",
+          "Bootstrapped Over Six Figures To Grow And Scale",
+          "Developed an Integrated Platform Combining Social, E-Commerce, Booking, and AI (Coming Soon)",
+          "Created Strategic Partnerships with Leading Beauty Professionals & Brands",
+          "Launched The Glamlink Edit"
+        ],
+        "nicheHeaderFontWeight": "font-bold",
+        "nicheHeaderAlignment": "left",
+        "professionalImage": "",
+        "niche": "Beauty Professional Turned Tech Founder",
+        "nicheTypography": {
+          "fontWeight": "font-medium",
+          "fontStyle": "italic",
+          "fontSize": "text-xl",
+          "headerFontSize": "text-5xl",
+          "color": "text-glamlink-teal",
+          "headerColor": "text-glamlink-teal",
+          "headerFontWeight": "font-medium",
+          "headerFontFamily": ""
+        },
+        "coverImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754980468503_magazine2Ftemp2Fcontent2Fcontent_1754976156424_49539.png?alt=media&token=45ad4b6b-697c-4796-833e-7ec30e1fac93",
+        "subtitleFontFamily": "font-[Roboto,sans-serif]",
+        "nicheTextColor": "text-gray-700",
+        "nicheHeaderColor": "text-gray-900",
+        "nicheHeaderFontSize": "text-2xl",
+        "socialLinks": {
+          "website": "https://glamlink.net",
+          "instagram": "https://instagram.com/glamlink_app",
+          "glamlinkProfile": ""
+        },
+        "type": "cover-pro-feature",
+        "glamlinkUsage": "",
+        "journey": "<span id=\"docs-internal-guid-092ecda2-7fff-0285-2724-cd69342691aa\" style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">Melanie Marks never set out to build just another app. She set out to rewrite the rules of an entire industry.</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">“I’ve been in beauty for over 15 years,” she says. “And I’ve seen&nbsp;how the most talented professionals are often the ones struggling the most to be seen, booked, and valued for what they’re worth.”</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">The problem wasn’t the talent. The problem was the systems.</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">Beauty professionals are being forced to navigate a patchwork of tools and platforms.  Chasing likes on social media, fighting algorithms, booking systems, payment links, and e-commerce stores, all while making people look and feel their best. “The systems are broken,” Marks says. “And if something’s broken, you can either complain about it or build something better.”</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">So she started building.</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">The first platform was small, too small. “I thought we could solve one pain point and let it grow from there,” she recalls. “But I quickly learned this industry doesn’t need a band-aid. It needs a full rebuild from the ground up.  But the goal has never changed, help professionals build their business.\"</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">Every setback was a pivot. Every roadblock, a blueprint for something stronger. Slowly, the idea grew from a simple MVP into a multi-layered platform. Designed to put professionals back in control, to give them not just tools, but opportunities.</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span id=\"docs-internal-guid-4af729d8-7fff-1035-fd4c-bf65ac0e2b83\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial;\"></span><span id=\"docs-internal-guid-deb57770-7fff-52ad-5ba2-441483b1792b\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">“I want beauty and wellness pros making six and seven figures, not just influencers,” Marks says. “Because if influencers can do it, the people with the education, skills and credentials should be killing it too. Glamlink makes that possible.</span></span><br class=\"Apple-interchange-newline\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial;\"></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">Now, Glamlink is a living ecosystem-a place where every feature drives back to a booking or a sale. Professionals can showcase their work, sell professional-grade products that deliver real results, educate clients, launch courses, and soon, tap into AI-powered discovery and exclusive brand collaborations.</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">“It’s not just about booking a service,” Marks explains. “It’s about building a business, whether you’re creating your own skincare line, expanding your education, or scaling what you’ve already built, Glamlink gives you a place to grow it and to dominate it.”</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-size: 15pt; font-family: Arial, sans-serif; background-color: transparent; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; vertical-align: baseline; white-space-collapse: preserve;\">Her journey has been anything but easy.&nbsp; Long nights turned into early mornings, building a vision from scratch while raising her 15-year-old son on her own. Every hurdle tested her, but none broke her. Instead, each challenge sharpened her resolve to create something that could change not only her life, but the lives of countless beauty and wellness professionals. That grit and unshakable belief are woven into Glamlink-a platform born from perseverance, purpose, and a vision to empower every professionals’ potential.</span></p><p dir=\"ltr\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; margin-top: 12pt; margin-bottom: 12pt; background-color: rgb(255, 255, 255); line-height: 1.38;\"><span style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246/0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-image: initial; font-family: Arial, sans-serif; font-size: 15pt; white-space-collapse: preserve;\">Now, she’s inviting the industry to step into what comes next.&nbsp; A platform built for beauty and wellness, by someone who has lived it, struggled through it, and refused to settle for anything less than transformation.</span></p></span>",
+        "coverImageAlt": "Melanie Marks - Glamlink Founder",
+        "pullQuote": "If something is broken, you can either complain or build something better.",
+        "nicheTextFontSize": "text-base"
+      },
+      "backgroundColor": {
+        "journey": "transparent",
+        "hero": "transparent",
+        "achievements": "transparent",
+        "main": "#FAF7F2",
+        "gallery": "transparent"
+      }
+    },
+    {
+      "title": "From The Treatment Room",
+      "backgroundColor": {
+        "articleSection": "transparent",
+        "sidebar": "transparent",
+        "quoteSection": "transparent",
+        "socialFollow": "#BCECF1",
+        "main": "#FAF7F2"
+      },
+      "content": {
+        "type": "maries-corner",
+        "sideStories": [
+          {
+            "content": "Keep skin supple with products that lock in moisture. Dry skin will age you fast!",
+            "title": "Hydrate & Moisturize",
+            "number": "1"
+          },
+          {
+            "content": "Schedule monthly treatments with a licensed aesthetician for advanced exfoliation and deep nourishment,",
+            "title": "Professional Care Counts",
+            "number": "2"
+          },
+          {
+            "number": "3",
+            "title": "Routine Is Everything",
+            "content": "Commit to a morning and evening regimen with a cleanser, targeted serum, moisturizer and SPF."
+          }
+        ],
+        "showAuthorInHeader": true,
+        "enableSingleColumn": false,
+        "authorImageSize": "custom",
+        "showPhotoGallery": false,
+        "headerLayout": "layout2",
+        "quoteStyle": "inline",
+        "mainStory": {
+          "authorImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754938124116_IMG_8053.JPEG?alt=media&token=b362215d-9a17-42dc-9a79-10f3144f799f",
+          "title": "There is no quicker way to look older than your age, than to have dry skin",
+          "authorTitle": "Clinical Aesthetician and Founder of MAYARI Skincare",
+          "content": "<span style=\"font-family: var(--font-roboto),Roboto,sans-serif;\">When I first became a licensed aesthetician, I went straight to work at a medical spa. &nbsp;Retinol was everywhere, prescribed to anyone who asked for it. &nbsp;Many of those patients would end up in my treatment room.</span><br><div><br></div><div>Fresh out of aesthetics school, I still carried the weight of textbook teachings. &nbsp;I'd been a skincare devotee my entire life, devouring ingredient research and product studies, &nbsp;I thought I knew exactly how skin should be treated. &nbsp;But it didn't take long to realize that much of what I'd been taught conflicted with what I was seeing in real life. &nbsp;</div><div><br></div><div>Client after client arrived with the same issues after weeks of retinol use: &nbsp;dryness, dehydration, redness, irritation, heightened sensitivity and in some cases, an increase in hyperpigmentation (brown spots). &nbsp;My initial advice was to reduce usage to one or two nights a week, allowing skin time to adjust. &nbsp;But even then, the problems persisted. &nbsp;It wasn't until I had clients stop retinol completely that their skin truly improved. &nbsp;</div><div><br></div><div>The mainstream belief is that retinol is the gold standard in anti-aging because it speeds up cellular turnover. In my experience, it often does the opposite, accelerating visible aging by stripping the skin of its moisture. I always tell people, \"There's no quicker way to look older than your age than to have dry skin\".</div><div><br></div><div>Many people are disappointed too hear this, given retinol's growing reputation. &nbsp;But skincare is not a \"one size fits all\" science, and popularity doesn't guarantee truth, &nbsp;My advice for a youthful complexion? &nbsp;Keep skin consistently hydrated and moisturized, ideally with monthly professional treatments that include advance exfoliation, such as dermaplaning, to restore that luminous, healthy glow.</div><div><br></div><div>I'll never forget one man who swore retinol had transformed his skin. &nbsp;He'd been using it for three years, until I looked up his product and discovered it didn't contain a drop of retinol. &nbsp;He'd achieved great skin without it, proving my point entirely.</div><div><br></div><div>If you want to age beautifully, focus on a non-comedogenic skincare routine, morning and night, that includes cleansing, a targeted serum, moisturizer, and eye cream if needed. &nbsp;The true secret to timeless skin isn't in a bottle of retinol, it's in keeping the skin healthy. &nbsp;</div>",
+          "articleTitle": "Why I Advise Against Retinol Use",
+          "authorName": "Marie Matteucci",
+          "backgroundImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754946848110_Your%20paragraph%20text-20.png?alt=media&token=4491b8d3-331f-4306-a8e9-1303fe27e9d4"
+        },
+        "authorImageWidth": 200,
+        "showSocialLink": true,
+        "subtitle2": "Why one skincare expert says its time to rethink the industry's \"gold standard\" ingredient and what to do instead ",
+        "showSideStories": true,
+        "photoGallery": {
+          "title": "PHOTO GALLERY"
+        },
+        "tagline": "Retinol:  The Beauty Myth That's Aging Your Skin",
+        "badgeText": "FOUNDING PRO",
+        "enableDropCap": true,
+        "subtitleColor": "text-yellow-600",
+        "displayNumbers": true,
+        "badgePadding": "px-3 py-1",
+        "subtitle2FontFamily": "font-[Lato,sans-serif]",
+        "authorImageHeight": 200,
+        "quoteTextColor": "text-white",
+        "authorImageBackground": "bg-[#f5e6d3]",
+        "mariesPicks": {
+          "title": "MARIE'S PICKS"
+        },
+        "subtitle2FontSize": "text-base",
+        "badgeFontSize": "text-xs",
+        "badgeWidth": "fixed",
+        "title": "From The Treatment Room",
+        "socialLink": {
+          "platform": "GlamLink",
+          "qrCode": "https://apps.apple.com/us/app/glamlink/id6502334118",
+          "followText": "Follow Marie",
+          "handle": "mmmbeautysecrets"
+        },
+        "dropCapColor": "",
+        "showMariesPicks": false,
+        "authorImagePositionX": 0,
+        "authorImagePosition": "center top",
+        "quoteAlignment": "bottom-center",
+        "authorImagePositionY": 0,
+        "dropCapStyle": "classic",
+        "numberedTipsTitle": "{count} Pro Tips For Youthful, Healthy Skin",
+        "subtitle2Color": "text-gray-900",
+        "authorBadgePosition": "bottom-center"
+      },
+      "subtitle": "Retinol:  The Beauty Myth That's Aging Your Skin",
+      "type": "maries-corner",
+      "id": "featured-story-3"
+    },
+    {
+      "content": {
+        "titleAlignment": "center",
+        "subtitleColor": "text-glamlink-teal",
+        "subtitleAlignment": "center",
+        "starName": "Glenn Gustafik ",
+        "quoteAuthor": "",
+        "subtitleFontFamily": "font-[Roboto,sans-serif]",
+        "starImage": {
+          "objectPositionX": 40,
+          "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755109216710_1000054023.jpg?alt=media&token=8ddd3224-b8f1-4ae4-bb63-83fdffacf795",
+          "objectFit": "cover",
+          "objectPositionY": 50
+        },
+        "contentTitle": "From Humble Beginnings To Beauty Empire",
+        "accoladesTitle": "Achievements & Recognition",
+        "starImageHeight": "50em",
+        "titleFontFamily": "font-[Montserrat,sans-serif]",
+        "starTitle": "Creator & Founder Of @Glennemeryskincare",
+        "subtitleFontSize": "text-3xl",
+        "quoteOverImage": true,
+        "quote": "Everyone Is Beautiful In Their Own Skin. ",
+        "titleFontSize": "text-6xl",
+        "socialLinks": {
+          "instagram": "",
+          "website": "",
+          "glamlinkProfile": "https://glamlink-website.vercel.app/"
+        },
+        "photoGallery": {
+          "title": "Glenn's Signature Set ",
+          "images": [
+            {
+              "url": {
+                "objectFit": "cover",
+                "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755110874584_1000053924.jpg?alt=media&token=c9c746f3-5618-4935-92fb-5ddeaa69c264"
+              },
+              "alt": "",
+              "caption": ""
+            },
+            {
+              "url": {
+                "objectPositionX": 70,
+                "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755110900949_1000054021.jpg?alt=media&token=c6f97e1b-f4dc-47d3-9848-494c7daa6954",
+                "objectFit": "cover"
+              },
+              "alt": "Glenn Emery Skincare",
+              "caption": ""
+            },
+            {
+              "url": {
+                "objectPositionX": 50,
+                "objectFit": "cover",
+                "objectPositionY": 50,
+                "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755111207428_1000054022.jpg?alt=media&token=33fd1764-68e0-4605-9343-786eca9eb725"
+              }
+            }
+          ]
+        },
+        "content": "<p>The Art Of Ageless Skin: Inside Glenn Gustafik's World Of Redefined Beauty</p><p>Tucked away in the charming enclave of Martinez, California, Glenn has quietly become one of the beauty industry's most intriguing visionaries, With over three decades of experience and a meticulous eye for detail, he has built Glenn Emery Skincare, a brand that feel less like a product line and more like an intimate, sensory journey.</p><p>For Gustafik, skin is a living canvas, one that tells a story of life well-lived, yet never resigned to time's brushstrokes, Specializing in mature complexions, his approach is both cynical and poetic: Combining advanced science with deep respect for the skin's history. \"I believe in working with the skin, not against it,\" he says, his tone equal parts conviction and artistry.</p><p>A pioneer in the use of plasma energy for skin rejuvenation and healing, Gustafik holds double certification in the field, a testament to his commitment to innovation. His multi-pronged philosophy treats the skin from the inside our, ensuring his clients see transformative results from their very first appointment.</p><p>The Glenn Emery Skincare collection crafted entirely by Gustafik himself, is a study in purity and purpose: all organic, vegan, never tested on animals, and priced to remain accessible without sacrificing luxury. Each formula is a blend of nourishing botanicals and high-performance actives, designed to restore the skin's vitality with elegant and ease.</p><p>But skincare is only part of his artistry. Gustafik is also a skilled perfumer, blending ethically sourced essential oils into fragrances that are as transportive as they are refined, each one a personal signature meant to linger like a cherished memory.</p><p>In a beauty landscape crowded with noise, Glenn Gustafik's voice is a rare note of clarity: timeless, intentional and undeniably luxurious. For those who seek more than just products, for those who crave an experience, his Martinez studio offers exactly that.</p><p></p><p>Marie Matteucci, Beauty Columnist, @my.spa.stories</p><p></p>",
+        "type": "rising-star",
+        "accolades": [
+          {
+            "icon": "⭐",
+            "title": "Numerous 5 Star Google Reviews",
+            "description": ""
+          },
+          {
+            "title": "Opened Glenn Emery Skincare",
+            "description": "",
+            "icon": "🔑"
+          },
+          {
+            "title": "Launched Glenn Emery Fragrance",
+            "icon": "✨",
+            "description": ""
+          }
+        ],
+        "bio": ""
+      },
+      "backgroundColor": {
+        "bio": "#f5e6d3",
+        "gallery": "linear-gradient(135deg, rgba(251, 191, 36, 0.05), white)",
+        "quote": "#ffffff",
+        "main": "#FAF7F2",
+        "accolades": "#BCECF1"
+      },
+      "id": "section-1754980748771",
+      "subtitle": "Glenn Gustafik ",
+      "title": "Rising Star",
+      "type": "rising-star"
+    },
+    {
+      "title": "Founder's Top Treatment ",
+      "content": {
+        "additionalInfo": "Pro Tip: Combine with LED therapy for enhanced results and offer as a premium package.",
+        "heroImage": {
+          "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fthumbnail_heroImage%2Fcontent_1755070512419_video-thumbnail-1755070512414.jpg?alt=media&token=e391807b-1ad5-4e8b-907c-a809d05de8d1"
+        },
+        "titleAlignment": "center",
+        "bookingLink": "",
+        "treatmentName": " Jet Plasma",
+        "duration": "30-60 mins",
+        "beforeAfter": {
+          "after": {
+            "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755054055936_IMG_8412.jpg?alt=media&token=2fd8d7af-3015-4974-829d-9c2e9af42ed6",
+            "objectFit": "cover"
+          },
+          "before": {
+            "objectFit": "cover",
+            "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755054070207_IMG_8413.jpg?alt=media&token=a53f5de3-2e67-4aca-92e5-bcb0b4b31715"
+          }
+        },
+        "whyTrending": "In the ever-evolving world of advanced skin treatments, few innovations have created as much buzz as Jet Plasma. Touted as the pain-free alternative to microneedling with results that rival (and sometimes surpass) more invasive procedures, Jet Plasma has quickly earned its place as one of the most in-demand treatments in beauty clinics worldwide.\nJet Plasma is a non-invasive, contactless skin rejuvenation technology that delivers a powerful stream of 13,000 volts of plasma energy deep into the dermis. Unlike traditional treatments that focus on the surface, Jet Plasma works from the inside out — stimulating collagen production, remodeling skin tissue, and jumpstarting the body’s natural healing response without breaking the skin.\nThe sensation? Surprisingly gentle. Clients describe it as a warm, slightly tingly feeling — no numbing cream, no downtime, no recovery period. This makes it a dream option for those who want visible, transformative results without the inconvenience of days spent hiding redness or swelling.\n",
+        "aCloserLook": "In the ever-evolving world of advanced skin treatments, few innovations have created as much buzz as Jet Plasma. Touted as the pain-free alternative to microneedling with results that rival  more invasive procedures, Jet Plasma has quickly earned its place as one of the most in-demand treatments in beauty clinics worldwide.&nbsp;<div><br></div><div>Jet Plasma is a non-invasive, skin rejuvenation technology that delivers a powerful stream of 13,000 volts of plasma energy deep into the dermis. Unlike traditional treatments that focus on the surface, Jet Plasma works from the inside out — stimulating collagen production, remodeling skin tissue, and jumpstarting the body’s natural healing response without breaking the skin.\nThe sensation? Surprisingly gentle. Clients describe it as a warm, slightly tingly feeling — no numbing cream, no downtime, no recovery period. This makes it a dream option for those who want visible, transformative results without the inconvenience of days spent hiding redness or swelling.\n\n</div>",
+        "proInsights": [
+          {
+            "quote": "Jet Plasma is my most requested treatment.  Clients love they can see immediate results with no downtime.",
+            "proName": "Melanie Marks ",
+            "proImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755050306701_IMG_4927.jpg?alt=media&token=fc7c094b-aa1b-40a2-8dcd-629c64c507a3"
+          }
+        ],
+        "whyItMatters": "",
+        "type": "top-treatment",
+        "bodyFontFamily": "font-[Merriweather,serif]",
+        "subtitleFontWeight": "font-medium",
+        "priceRange": "$200+",
+        "benefits": [
+          "Evens Skin Tone & Texture ",
+          "No Pain, No Downtime",
+          "Treats Fine Lines & Wrinkles, Loss Of Elasticity, Stretch Marks",
+          "Helps With Acne, Acne Scars, Hyperpigmentation & Melasma ",
+          "Pairs Well With Other Treatments "
+        ],
+        "results": "Most clients notice an immediate improvement in tone and texture, with continued results developing over the next several weeks. Depending on your skin’s natural cellular turnover (typically 28–45 days) and the number of treatments completed, benefits can last anywhere from 1–3 months. For longer-lasting results, a consistent treatment plan is recommended.",
+        "subtitleColor": "text-glamlink-teal",
+        "frequency": "Weekly-Monthly ",
+        "heroVideoSettings": {
+          "videoType": "file",
+          "video": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Ffield_video%2Fvideo_1755057547988_Untitled%20design-2.mp4?alt=media&token=cda0665a-96fb-4d41-8226-e5e754ca405f"
+        },
+        "treatmentNameTypography": {
+          "fontWeight": "font-bold",
+          "fontFamily": "font-sans",
+          "color": "text-glamlink-teal",
+          "alignment": "center",
+          "fontSize": "text-2xl",
+          "fontStyle": ""
+        }
+      },
+      "id": "top-treatment-1",
+      "backgroundColor": {
+        "proInsights": "#ffffff",
+        "main": "#FAF7F2",
+        "details": "transparent",
+        "stats": "#BCECF1",
+        "goodToKnow": "#BCECF1"
+      },
+      "subtitle": "",
+      "type": "top-treatment"
+    },
+    {
+      "id": "product-spotlight-1",
+      "title": "Founder's Top Product Spotlight",
+      "backgroundColor": {
+        "main": "#FAF7F2",
+        "productInfo": "linear-gradient(180deg, white, #f9fafb)"
+      },
+      "content": {
+        "titleAlignment": "center",
+        "shopLink": "",
+        "subtitleColor": "text-glamlink-teal",
+        "subtitleAlignment": "center",
+        "reviewCount": "",
+        "titleFontFamily": "font-[Montserrat,sans-serif]",
+        "proRecommendation": {
+          "proName": "Melanie Marks ",
+          "proImage": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755105306305_IMG_8435.JPG?alt=media&token=5366f391-e233-4a0c-a7ac-e588f51a5e88",
+          "quote": "As a licensed esthetician, I often recommend the Face Reality® regimen to my acne-prone clients for its targeted, proven results. On a personal note, I struggled with stubborn perioral dermatitis for over a year, despite trying multiple prescription ointments from dermatologists. Once I incorporated Face Reality’s Acne Med into my routine, the difference was remarkable. It cleared and calmed my skin when nothing else worked. For best results, I recommend pairing it with the complete Face Reality system to support and protect the skin barrier while treating breakouts."
+        },
+        "unitsSold": "",
+        "similarProducts": [
+          {
+            "link": "https://www.apps.apple.com/us/app/glamlink/id6502334118",
+            "image": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755108499816_UGC_Face%20Reality-2.png?alt=media&token=8d511d71-4dc0-46d2-b6a9-874a9733fab2",
+            "name": "Ultra Gentle Cleanser",
+            "price": 20,
+            "id": ""
+          },
+          {
+            "link": "https://apps.apple.com/us/app/glamlink/id6502334118",
+            "id": "",
+            "image": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755107958439_IMG_8437.jpg?alt=media&token=6f713fcc-8049-47c2-b660-7012d240293a",
+            "price": 40,
+            "name": "Sulfur Spot"
+          }
+        ],
+        "rating": "",
+        "discount": "",
+        "productName": "Acne Med ",
+        "keyFeatures": [
+          "Targets acne-causing bacteria deep within the pores",
+          "Helps prevent new breakouts and reduces inflammation"
+        ],
+        "subtitleFontFamily": "font-[Roboto,sans-serif]",
+        "originalPrice": "",
+        "description": "Face Reality Acne Med is a water-based benzoyl peroxide gel available in three strengths — mild (2.5%), moderate (5%), and maximum (10%), allowing for a tailored approach to clearing acne. Powered by Micro-Smooth Technology™, this formula combines micronized benzoyl peroxide to target acne-causing bacteria, unclog pores, and calm irritation. For best results, Acne Med pairs beautifully with a complete Face Reality regimen designed by a trained professional.",
+        "productImage": {
+          "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcropped_productImage_1755126322451.jpg?alt=media&token=6dc74b86-84db-4c2a-a5cb-009c9535317b",
+          "objectPositionX": 0,
+          "originalUrl": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755098868921_76972.jpg?alt=media&token=23644af3-017b-4314-b726-35d8ddc17307",
+          "objectFit": "cover",
+          "cropData": {
+            "crop": {
+              "y": 48.36040683962267,
+              "x": 0
+            },
+            "rotation": 0,
+            "croppedAreaPixels": {
+              "width": 1284,
+              "x": 0,
+              "y": 70,
+              "height": 1000
+            },
+            "aspectRatio": 1.284,
+            "zoom": 1
+          },
+          "objectPositionY": 10
+        },
+        "ingredients": [
+          "Benzoyl Peroxide (2.5%, 5%, and 10%)",
+          "Sodium Hyaluronate",
+          "Bisabolol",
+          "Glycerin",
+          "Propanediol"
+        ],
+        "isBestseller": true,
+        "brandName": "Face Reality",
+        "type": "top-product-spotlight",
+        "price": 34,
+        "reviewHighlights": [
+          "I love Face Reality! It’s the only thing I trust for my sensitive skin",
+          "My teen’s skin finally cleared when nothing else worked, this was the only product that made a real difference.",
+          "My breakouts started clearing within weeks. My skin feels calmer, smoother, and so much healthier."
+        ]
+      },
+      "subtitle": "Pro Trusted Acne Solution",
+      "type": "top-product-spotlight"
+    },
+    {
+      "subtitle": "",
+      "content": {
+        "titleFontSize": "text-5xl md:text-6xl",
+        "backgroundImage": "",
+        "ctaLink": "https://linktr.ee/glamlink_app",
+        "nextIssueTitle": "The Glamlink Preview",
+        "showWhatsNext": true,
+        "titleFontWeight": "font-bold",
+        "showSpotlightReel": true,
+        "upcomingHighlights": [
+          {
+            "title": "Highlight 1",
+            "description": "This is my 1st highlight",
+            "image": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754980817895_gold_badge.png?alt=media&token=3a53f1bd-c48d-4e24-903b-8d3e3fa9b17b"
+          },
+          {
+            "image": {
+              "url": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754895821165_sleep_mask.png?alt=media&token=5b7463ac-9bc6-474a-b2da-c4b320a5ab91"
+            },
+            "title": "Second Highlight"
+          }
+        ],
+        "bullets": [
+          "Create your professional profile on Glamlink",
+          "Upload your best work and client transformations",
+          "Get discovered by thousands of potential clients"
+        ],
+        "upcomingHighlightsTitle": "Coming Soon",
+        "showJoinMovement": true,
+        "spotlights": [
+          {
+            "link": "https://www.google.com/?zx=1755065530779&no_sw_cr=1",
+            "caption": "A badge",
+            "image": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755065512210_gold_badge.png?alt=media&token=a83452f4-15e6-48d1-bc74-5c32d7c02b9b",
+            "name": "First item"
+          },
+          {
+            "image": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1754895821165_sleep_mask.png?alt=media&token=5b7463ac-9bc6-474a-b2da-c4b320a5ab91",
+            "link": "https://www.google.com/?zx=1755065530779&no_sw_cr=1",
+            "caption": "",
+            "name": "2nd item"
+          },
+          {
+            "image": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755065570389_placeholder.png?alt=media&token=0d5e12cd-bd2c-4766-ba99-7c3cbda6405c",
+            "link": "https://www.google.com/?zx=1755065530779&no_sw_cr=1",
+            "name": "Placeholder item"
+          }
+        ],
+        "heroHeadline": "Be Seen. Be Booked. Be Glam.",
+        "subheadline": "Join the beauty network today",
+        "ctaButtonText": "Join Glamlink Pro",
+        "type": "magazine-closing",
+        "reelSubTitle": "Discover the next generation of beauty professionals",
+        "ctaQrCode": "https://linktr.ee/glamlink_app",
+        "ctaHeadline": "Get Featured. Get Discovered. Join Glamlink Today.",
+        "nextIssueDate": "2025-08-25",
+        "titleFontFamily": "font-[Montserrat,sans-serif]",
+        "nextIssueCover": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazine%2Ftemp%2Fcontent%2Fcontent_1755065442024_placeholder.png?alt=media&token=c6926980-8c86-4044-ac0f-de3f2003f7d9",
+        "reelTitle": "Rising Pros to Watch",
+        "useOverlayStyle": false,
+        "ctaTagline": "Founder's Badge-Limited Time",
+        "titleColor": "text-glamlink-teal",
+        "gridLayout": "3x2"
+      },
+      "title": "Up Next In Glamlink",
+      "backgroundColor": {
+        "whatsNext": "transparent",
+        "main": "#FAF7F2",
+        "joinMovement": "#ffffff",
+        "spotlightReel": "transparent"
+      },
+      "type": "magazine-closing",
+      "id": "section-1755065224247"
+    }
+  ],
+  "coverImageAlt": "Glamlink Magazine Issue 1 - Summer Glow Edition",
+  "pdfUrl": "https://firebasestorage.googleapis.com/v0/b/glamlink-demo.firebasestorage.app/o/magazines%2F2025-08-04%2Fmagazine.pdf?alt=media&token=a99ea6e0-5f2c-452e-b5b8-cb9697ad264a",
+  "issueDate": "2025-08-04",
+  "isEmpty": false,
+  "textPlacement": {
+    "featuredTitlePosition": {
+      "2xl": {
+        "top": "80%",
+        "left": "48%"
+      },
+      "md": {
+        "left": "54%",
+        "top": "85%"
+      },
+      "lg": {
+        "left": "53%",
+        "top": "82%"
+      },
+      "default": {
+        "top": "80%",
+        "left": "52%"
+      },
+      "sm": {
+        "top": "86%",
+        "left": "55%"
+      }
+    },
+    "titlePosition": {
+      "2xl": {
+        "top": "88%",
+        "left": "10%",
+        "textAlign": "center"
+      },
+      "sm": {
+        "top": "91%",
+        "left": "33%"
+      },
+      "lg": {
+        "top": "88%",
+        "left": "17%"
+      },
+      "default": {
+        "top": "88%",
+        "left": "23%",
+        "textAlign": "left"
+      },
+      "md": {
+        "top": "91%",
+        "left": "32%"
+      }
+    },
+    "horizontalAlign": "center",
+    "featuredPersonPosition": {
+      "2xl": {
+        "top": "57%",
+        "left": "1%",
+        "width": "200px"
+      },
+      "sm": {
+        "top": "55%",
+        "left": "3%",
+        "width": "170px"
+      },
+      "default": {
+        "width": "150px",
+        "left": "2%",
+        "top": "55%"
+      },
+      "lg": {
+        "top": "50%",
+        "left": "0%",
+        "width": "200px"
+      },
+      "md": {
+        "width": "",
+        "left": "2%",
+        "top": "52%"
+      }
+    },
+    "verticalAlign": "bottom"
+  }
+}
